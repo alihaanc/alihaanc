@@ -22,7 +22,10 @@
 
 ## `01` — About Me
 
-<img align="right" src="https://i.imgur.com/1ZvVkDc.gif" width="230"/>
+<img align="right"
+     src="https://i.imgur.com/1ZvVkDc.gif"
+     width="280"
+     alt="Mario Coding"/>
 
 ```yaml
 name: Alihan Çoban
