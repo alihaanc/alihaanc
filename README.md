@@ -1,45 +1,128 @@
 
+<div align="center">
 
-![mario coding](https://i.imgur.com/1ZvVkDc.gif)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:00B4D8&height=220&section=header&text=Alihan%20Çoban&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Embedded%20Software%20Developer&descAlignY=60&descSize=18" width="100%"/>
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Embedded+Software+Developer;C+%2F+C%2B%2B+%2F+Python;Embedded+Linux+%26+RTOS;From+Hardware+to+Software" alt="Typing SVG"/>
+</a>
 
+<br/>
 
+<a href="https://www.linkedin.com/in/alihan-%C3%A7oban-71a832202/">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00B4D8"/>
+</a>
+<a href="https://github.com/alihaanc">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
+<img src="https://komarev.com/ghpvc/?username=alihaanc&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge"/>
 
-## Embedded Software Developer
-<img src ="https://media.giphy.com/media/3oFzmkkwfOGlzZ0gxi/giphy.gif" align="right" width="200" height="200">
+</div>
 
+## `01` — About Me
 
+<img align="right" src="https://i.imgur.com/1ZvVkDc.gif" width="230"/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alihaanc&label=Profile%20views&color=0e75b6&style=flat" alt="alihaanc" /> </p>
+```yaml
+name: Alihan Çoban
+role: Embedded Software Developer
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/alihan-%C3%A7oban-71a832202/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alihaanc" height="30" width="40" /></a>
+interests:
+  - Embedded Systems
+  - Real-Time Operating Systems
+  - Embedded Linux
+  - Firmware Development
+  - Hardware & Software Integration
+  - Control Systems
 
-- 🌱 I’m currently learning **Embedded system,Linux,RTOS**
-- 👨‍💻 All of my projects are available in this page.
+philosophy: "Keep it simple, deterministic and reliable."
+```
 
+<br clear="both"/>
 
-## Languages and Tools
-
-<a href="https://www.cprogramming.com/" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" style="max-width: 100%;"><a href="https://isocpp.org/home/terms-of-use" rel="nofollow"> <img src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" alt="c" width="40" height="40" style="max-width: 100%;"></a><a href="https://www.python.org/" rel="nofollow"> <img src="https://user-images.githubusercontent.com/93796314/208193773-3ad5bd03-c470-4452-9d56-4c9c8f5b8954.png" alt="c" width="40" height="40" style="max-width: 100%;"> </a></a><a href="https://www.mathworks.com/products/matlab.html" rel="nofollow"> <img src="https://user-images.githubusercontent.com/93796314/208193945-6f119cfb-46e5-47fb-882c-4175b03ac30f.png" alt="c" width="40" height="40" style="max-width: 100%;"> </a></a></a><a href="https://git-scm.com/" rel="nofollow"> <img src="https://user-images.githubusercontent.com/93796314/208194263-3e24ebf3-549b-4937-921e-64ea0c68400e.png" alt="c" width="40" height="40" style="max-width: 100%;"> </a><a href="https://www.kicad.org/" rel="nofollow"> <img src="https://user-images.githubusercontent.com/93796314/208251823-86d5cb85-328a-4e63-a948-708611084228.svg" alt="c" width="40" height="40" style="max-width: 100%;"> </a>
-
-## 📈Statistic
+## `02` — Technology Stack
 
 <div align="center">
-  <a href="https://github.com/alihaanc">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alihaanc&layout=compact&langs_count=7&theme=react&hide_border=true"/>
-  </div>
-  
 
-<div align="center">     
- <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100">      
- <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100">      
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,matlab&theme=dark"/>
+
+### Embedded Systems & Development
+
+<img src="https://img.shields.io/badge/Embedded_Systems-0D1117?style=for-the-badge&logo=arm&logoColor=00B4D8"/>
+<img src="https://img.shields.io/badge/RTOS-0D1117?style=for-the-badge&logo=freertos&logoColor=00B4D8"/>
+<img src="https://img.shields.io/badge/Embedded_Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+
+### Engineering & Development Tools
+
+<img src="https://skillicons.dev/icons?i=linux,git,github&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/KiCad-0D1117?style=for-the-badge&logo=kicad&logoColor=00B4D8"/>
+<img src="https://img.shields.io/badge/MATLAB-0D1117?style=for-the-badge&logo=mathworks&logoColor=orange"/>
+
 </div>
-  
-  
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/alihancoban"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/alihancoban" /></a></p><br><br>
 
-  
+## `03` — Engineering Focus
+
+<div align="center">
+
+| Domain | Focus Areas |
+| :--- | :--- |
+| **Firmware** | Low-level programming, embedded C/C++ |
+| **Real-Time Systems** | RTOS, timing, deterministic behavior |
+| **Embedded Linux** | System-level software development |
+| **Hardware** | PCB design, hardware-software integration |
+| **Control Systems** | Signal processing, system stability |
+
+</div>
+
+
+## `04` — GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alihaanc&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&text_color=C9D1D9&include_all_commits=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alihaanc&layout=compact&hide_border=true&bg_color=0D1117&title_color=00B4D8&text_color=C9D1D9&langs_count=6"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=alihaanc&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8"/>
+
+</div>
+
+
+## `05` — Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/alihaanc">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alihaanc&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph"/>
+</a>
+
+</div>
+
+
+
+## `06` — Support
+
+<div align="center">
+
+If you find my projects useful, consider supporting my work.
+
+<a href="https://www.buymeacoffee.com/alihancoban">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Buy Me A Coffee"/>
+</a>
+
+<br/><br/>
+
+<code>while (1) { learn(); build(); improve(); }</code>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112D4E,100:00B4D8&height=100&section=footer" width="100%"/>
+
